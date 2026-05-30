@@ -1,0 +1,16 @@
+{
+  "name": "tool-directory",
+  "version": "1.0.0",
+  "description": "团队工具目录 — MCP + Web 双入口",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "uuid": "^11.1.0"
+  }
+}
